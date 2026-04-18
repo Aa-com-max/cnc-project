@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GMICNC01 Machine Info</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+            /* Animation */
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeSlideUp 1s ease forwards;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+
+            opacity: 0;
+            animation: fadeIn 1.5s ease forwards;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 10px;
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+
+            opacity: 0;
+            transform: scale(0.95);
+            animation: zoomIn 1.2s ease forwards;
+            animation-delay: 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .info {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .info p {
+            opacity: 0;
+            transform: translateX(-20px);
+            animation: slideIn 0.6s ease forwards;
+        }
+
+        /* Staggered animation for each line */
+        .info p:nth-child(1) { animation-delay: 0.6s; }
+        .info p:nth-child(2) { animation-delay: 0.8s; }
+        .info p:nth-child(3) { animation-delay: 1s; }
+        .info p:nth-child(4) { animation-delay: 1.2s; }
+        .info p:nth-child(5) { animation-delay: 1.4s; }
+        .info p:nth-child(6) { animation-delay: 1.6s; }
+        .info p:nth-child(7) { animation-delay: 1.8s; }
+
+        .info strong {
+            color: #000;
+        }
+
+        /* Keyframes */
+        @keyframes fadeSlideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes zoomIn {
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes slideIn {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>GMICNC01</h1>
+
+    <img src="https://via.placeholder.com/800x400?text=CNC+Machine" alt="GMICNC01 CNC Machine">
+
+    <div class="info">
+        <p><strong>Machine Name:</strong> GMICNC01</p>
+        <p><strong>Type:</strong> CNC Milling Machine</p>
+        <p><strong>Manufacturer:</strong> GMI Industries</p>
+        <p><strong>Control System:</strong> Fanuc / Siemens</p>
+        <p><strong>Working Area:</strong> 1000mm x 500mm x 500mm</p>
+        <p><strong>Spindle Speed:</strong> Up to 8000 RPM</p>
+        <p><strong>Usage:</strong> Precision machining, metal cutting, prototyping</p>
+        <p><strong>Description:</strong> 
+            GMICNC01 is a high-precision CNC machine designed for industrial manufacturing. 
+            It offers excellent accuracy, repeatability, and efficiency for complex machining tasks.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
